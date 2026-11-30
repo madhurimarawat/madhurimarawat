@@ -16,7 +16,7 @@ description: >-
 
 # Website URL and Repository Path
 url: "https://madhurimarawat.github.io"
-baseurl: ""
+baseurl: "/madhurimarawat"
 
 # Author Information
 author:
