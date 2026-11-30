@@ -26,8 +26,8 @@ author:
 repository: madhurimarawat/madhurimarawat
 
 # Language and Localization
-lang: en-US
-timezone: Asia/Kolkata
+lang: "en-US"
+timezone: "Asia/Kolkata"
 
 # Theme Configuration
 remote_theme: pages-themes/hacker@v0.2.0
@@ -35,8 +35,9 @@ remote_theme: pages-themes/hacker@v0.2.0
 # Required Theme Plugin
 plugins:
   - jekyll-remote-theme
+  - jekyll-seo-tag
 
-# Repository Download Links
+# Theme Settings
 show_downloads: false
 
 # SEO and Social Sharing
@@ -52,6 +53,14 @@ highlighter: rouge
 kramdown:
   input: GFM
   syntax_highlighter: rouge
+  parse_block_html: true
+  parse_span_html: true
+  hard_wrap: false
+  auto_ids: true
+
+# HTML Output
+# Preserve HTML elements and attributes in Markdown content
+strict_front_matter: false
 
 # Permalinks and Build Settings
 permalink: pretty
