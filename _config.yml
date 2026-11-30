@@ -1,0 +1,68 @@
+# ==========================================
+# MADHURIMA RAWAT
+# Personal Developer Profile
+# Jekyll + Hacker Theme
+# ==========================================
+
+# Site Information
+title: "Madhurima Rawat"
+tagline: "Code Connected... 🤝"
+
+description: >-
+  Welcome to the official developer space of Madhurima Rawat.
+  Explore my technical skills, programming languages, frameworks,
+  libraries, projects, certifications, achievements, and contributions
+  across software development, AI, machine learning, and technology.
+
+# Website URL and Repository Path
+url: "https://madhurimarawat.github.io"
+baseurl: ""
+
+# Author Information
+author:
+  name: "Madhurima Rawat"
+
+# Repository Information
+repository: madhurimarawat/madhurimarawat
+
+# Language and Localization
+lang: en-US
+timezone: Asia/Kolkata
+
+# Theme Configuration
+remote_theme: pages-themes/hacker@v0.2.0
+
+# Required Theme Plugin
+plugins:
+  - jekyll-remote-theme
+
+# Repository Download Links
+show_downloads: false
+
+# SEO and Social Sharing
+social:
+  name: "Madhurima Rawat"
+  links:
+    - "https://github.com/madhurimarawat"
+
+# Markdown and Code Highlighting
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# Permalinks and Build Settings
+permalink: pretty
+
+# Files and Directories to Exclude
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .github
+  - .gitignore
+  - LICENSE
+  - CONTRIBUTING.md
