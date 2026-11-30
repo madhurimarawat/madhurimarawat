@@ -5,7 +5,7 @@
 <!-- Personalized Name Blocks -->
 <!-- Created with the NameBlock Designer tool, which is featured in my portfolio. Explore the tool here: https://madhurimarawat.github.io/NameBlock-Designer/ -->
 <!-- Showcasing my web development skills and creativity -->
-<a href = "https://madhurimarawat.github.io/NameBlock-Designer/"><img src = "https://github.com/madhurimarawat/Portfolio-Website/blob/main/images/Designed%20Name.png" title = "NameBlock" alt = "NameBlock"></a>
+<a href = "https://madhurimarawat.github.io/NameBlock-Designer/"><img src = "https://raw.githubusercontent.com/madhurimarawat/Portfolio-Website/main/images/Designed%20Name.png" title = "NameBlock" alt = "NameBlock"></a>
 
 <!-- Introduction Section-->
 <div align="center">
@@ -46,14 +46,14 @@
         alt="Medium Logo"><img src="https://cdn4.iconfinder.com/data/icons/social-media-2210/24/Medium-512.png"
             title="Medium Profile" alt="Medium Logo" height=35></a> &nbsp &nbsp &nbsp
     <a href="https://madhurimarawat.github.io/CodeCulture-Daily/"><img
-            src="https://github.com/madhurimarawat/CodeCulture-Daily/blob/main/docs/images/Logo.png" height=35
+            src="https://raw.githubusercontent.com/madhurimarawat/CodeCulture-Daily/main/docs/images/Logo.png" height=35
             title="CodeCulture" alt="CodeCulture"></a>&nbsp &nbsp &nbsp
     <a href="https://madhurimarawat.github.io/Madhurima-Mindscape/"><img
-            src="https://github.com/madhurimarawat/Madhurima-Mindscape/blob/main/images/Logo.png" height=35
+            src="https://raw.githubusercontent.com/madhurimarawat/Madhurima-Mindscape/main/images/Logo.png" height=35
             title="Madhurima Mindscape" alt="Madhurima Mindscape"></a>
              &nbsp &nbsp &nbsp
     <a href="https://madhurimarawat.github.io/Badger-Icons/"><img
-            src="https://github.com/madhurimarawat/Badger-Icons/blob/main/images/badger-logo.png" height=35
+            src="https://raw.githubusercontent.com/madhurimarawat/Badger-Icons/main/images/badger-logo.png" height=35
             title="Badger Icons" alt="Badger Icons"></a>
 
 </p>
