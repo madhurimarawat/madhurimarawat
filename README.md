@@ -147,16 +147,16 @@ Click on the icon to see the associated repository
             height="40" alt="Sphinx"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Software-Engineering"><img
             src="https://avatars.githubusercontent.com/u/109019481?s=280&v=4"
-            height="40" alt="Software Engineering Tool"></a> &nbsp; &nbsp;
+            height="40" alt="Mkdocs"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Software-Engineering"><img
             src="https://devopstutodoc.readthedocs.io/en/latest/_images/pdoc_logo.png"
             height="40" alt="pdoc"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/CSVTU-GPT"><img
             src="https://cdn.dribbble.com/userupload/31760826/file/original-e524803442d2c06b859f5b093f1334b8.png?resize=1600x1200"
-            height="40" alt="CSVTU GPT"></a> &nbsp; &nbsp;
+            height="40" alt="Fuzzywuzzy"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Madhurima-Mindscape"><img
             src="https://repository-images.githubusercontent.com/59227528/0dfbe280-8550-11e9-9160-5688d1b3b508"
-            height="40" alt="Madhurima Mindscape"></a>
+            height="40" alt="Jekyll"></a>
 </p>
 
 ### 💻 &nbsp;Databases :
@@ -195,13 +195,13 @@ Click on the icon to see the associated repository
         src="https://logonoid.com/images/pycharm-logo.png"
         height="40" alt="PyCharm"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Programming-in-PHP"><img
-        src="https://brandslogos.com/wp-content/uploads/images/large/visual-studio-code-logo.png"
+        src="https://images.seeklogo.com/logo-png/38/2/visual-studio-code-logo-png_seeklogo-384323.png"
         height="40" alt="Visual Studio Code"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Library-Management-System"><img
-        src="https://th.bing.com/th?id=OSAAS.67CE744F3AF9AB3181DA21630627453B&w=80&h=80&o=6&dpr=2&pid=5.1"
-        height="40" alt="Library Management Tool"></a> &nbsp; &nbsp;
+        src="https://kids.kiddle.co/images/thumb/6/69/Notepad%2B%2B_Logo.svg/512px-Notepad%2B%2B_Logo.svg.png"
+        height="40" alt="Notepad++"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Ruby-Programming"><img
-        src="https://th.bing.com/th/id/R.867a8cd55ef989b2f5bac14fdf629e4b?rik=znGQGWA%2faYKlog&riu=http%3a%2f%2ficons.iconarchive.com%2ficons%2fpapirus-team%2fpapirus-apps%2f512%2fkomodo-icon.png&ehk=aWPRlGNwswtsl5aMHlkF%2f78DK4boKtzEDmPjSSEMshU%3d&risl=&pid=ImgRaw&r=0"
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Komodo_IDE_logo.png/500px-Komodo_IDE_logo.png"
         height="40" alt="Komodo IDE"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Stock-Market-Prediction"><img
         src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg"
