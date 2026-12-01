@@ -493,7 +493,7 @@ During this program, I developed expertise in creating ML models and contributed
  
 <!-- JOKE-SECTION-START -->
 **😂 Joke of the Day:**
-> Deep Learning: When you need 10,000 GPUs to recognize a **stop sign** but a toddler does it instantly. 🛑🤯
+> Brainfuck is a great language. For torture. 🤯💀
 <!-- JOKE-SECTION-END -->
 
 </details>
