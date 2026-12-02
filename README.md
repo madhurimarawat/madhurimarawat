@@ -71,33 +71,33 @@ Click on the icon to see the associated repository
 <p>
     <a href="https://github.com/madhurimarawat/Data-structure-using-C"><img
         src="https://raw.githubusercontent.com/madhurimarawat/Badger-Icons/main/assets/programming_languages/c/concept-logo-1-transparent.webp"
-        height="40" alt="C Programming"></a> &nbsp; &nbsp;
+        height="40" title="C Programming" alt="C Programming"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Object-oriented-programming-with-c-plus-plus"><img
         src="https://raw.githubusercontent.com/madhurimarawat/Badger-Icons/main/assets/programming_languages/c++/concept-logo-2-transparent.webp"
-        height="40" alt="C++ Programming"></a> &nbsp; &nbsp;
+        height="40" title="C++ Programming" alt="C++ Programming"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Analysis-and-Design-of-Algorithm-using-python"><img
             src="https://raw.githubusercontent.com/madhurimarawat/Badger-Icons/main/assets/programming_languages/python/concept-icon-1-transparent.webp"
-            height="40" alt="Python"></a> &nbsp; &nbsp;
+            height="40" title="Python" alt="Python"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/R-for-Datascience"><img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" height="40" alt="R Programming"></a> &nbsp; &nbsp;
+            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" height="40" title="R Programming" alt="R Programming"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Website-Frontend-Developement"><img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-plain-wordmark.svg" height="40" alt="CSS3"></a>
+            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-plain-wordmark.svg" height="40" title="CSS3" alt="CSS3"></a>
     &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Website-Frontend-Developement"><img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" height="40" alt="HTML5"></a> &nbsp; &nbsp;
+            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" height="40" title="HTML5" alt="HTML5"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Website-Frontend-Developement"><img
             src="https://cdn.iconscout.com/icon/free/png-256/free-javascript-logo-icon-download-in-svg-png-gif-file-formats--brand-company-business-brands-pack-logos-icons-2284965.png"
-            height="40" alt="JavaScript"></a> &nbsp; &nbsp;
+            height="40" title="JavaScript" alt="JavaScript"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Programming-in-PHP"><img
-            src="https://pngimg.com/uploads/php/php_PNG35.png" height="40" alt="PHP"></a> &nbsp; &nbsp;
+            src="https://pngimg.com/uploads/php/php_PNG35.png" height="40" title="PHP" alt="PHP"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Ruby-Programming"><img
             src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/ruby-programming-language-icon.png"
-            height="40" alt="Ruby"></a> &nbsp; &nbsp;
+            height="40" title="Ruby" alt="Ruby"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Scratch-Programming"><img
             src="https://lh5.googleusercontent.com/proxy/L6T7lVGLZ38PRbqZnYRDpOh4duEaQFa5uflTN_MaqLp9wvq2x6W7ezFVcJ8nt-bhaUp1ipBetVMXdodaX3lv=s0-d"
-            height="40" alt="Scratch"></a> &nbsp; &nbsp;
+            height="40" title="Scratch" alt="Scratch"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Java-Programming"><img
-            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" height="40" alt="Java"></a>
+            src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" height="40" title="Java" alt="Java"></a>
 </p>
 
 ### 📑 &nbsp;Frameworks & Libraries :
@@ -105,58 +105,61 @@ Click on the icon to see the associated repository
 <p>
     <a href="https://github.com/madhurimarawat/Python-for-Datascience"><img
             src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg"
-            height="40" alt="NumPy"></a> &nbsp; &nbsp;
+            height="40" title="NumPy" alt="NumPy"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Python-for-Datascience"><img
             src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original-wordmark.svg"
-            height="40" alt="Pandas"></a> &nbsp; &nbsp;
+            height="40" title="Pandas" alt="Pandas"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Python-for-Datascience"><img
             src="https://github.com/madhurimarawat/madhurimarawat/assets/105432776/ec9a7987-9e5a-40ec-a806-66cdf2a9235d"
-            height="40" alt="Matplotlib"></a> &nbsp; &nbsp;
+            height="40" title="Matplotlib" alt="Matplotlib"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Data-Visualization-using-python"><img
             src="https://user-images.githubusercontent.com/315810/92254613-279c8000-ee9f-11ea-9b73-5622a7d95f3f.png"
-            height="40" alt="Seaborn"></a> &nbsp; &nbsp;
+            height="40" title="Seaborn" alt="Seaborn"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Machine-Learning-Using-Python"><img
             src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg"
-            height="40" alt="Scikit-learn"></a> &nbsp; &nbsp;
+            height="40" title="Scikit-learn" alt="Scikit-learn"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Machine-Learning-Using-Python"><img
             src="https://raw.githubusercontent.com/rasbt/mlxtend/master/docs/sources/img/logo.png"
-            height="40" alt="MLxtend"></a> &nbsp; &nbsp;
+            height="40" title="MLxtend" alt="MLxtend"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Machine-Learning-Projects-In-Python"><img
             src="https://github.com/madhurimarawat/madhurimarawat/assets/105432776/822844e1-0285-49a8-b8a9-078ff069c2d1"
-            height="40" alt="Pickle"></a> &nbsp; &nbsp;
+            height="40" title="Pickle" alt="Pickle"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Machine-Learning-Projects-In-Python"><img
             src="https://raw.githubusercontent.com/joblib/joblib/main/doc/_static/joblib_logo.svg"
-            height="40" alt="Joblib"></a>
+            height="40" title="Joblib" alt="Joblib"></a>
     <a href="https://github.com/madhurimarawat/R-Projects"><img
             src="https://github.com/madhurimarawat/madhurimarawat/assets/105432776/3793ae82-1a6f-4f7e-a3f6-f8044f1e86d1"
-            height="40" alt="GGPlot2"></a> &nbsp; &nbsp;
+            height="40" title="GGPlot2" alt="GGPlot2"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Library-Management-System"><img
             src="https://user-images.githubusercontent.com/74038190/212280805-9bcb336b-8c55-46a8-abf8-ff286ab55472.gif"
-            height="40" alt="Bootstrap"></a> &nbsp; &nbsp;
+            height="40" title="Bootstrap" alt="Bootstrap"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Natural-Language-Processing-in-Python"><img
             src="https://www.ahlantechnology.com/wp-content/uploads/2022/01/NLTK.png"
-            height="40" alt="NLTK"></a> &nbsp; &nbsp;
+            height="40" title="NLTK" alt="NLTK"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Web-Scrapper-Functions"><img
             src="https://requests.readthedocs.io/en/latest/_static/requests-sidebar.png"
-            height="40" alt="Python Requests"></a> &nbsp; &nbsp;
+            height="40" title="Python Requests" alt="Python Requests"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Software-Engineering"><img
             src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg"
-            height="40" alt="Pytest"></a> &nbsp; &nbsp;
+            height="40" title="Pytest" alt="Pytest"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Software-Engineering"><img
             src="https://blackfennec.org/images/sphinx.png"
-            height="40" alt="Sphinx"></a> &nbsp; &nbsp;
+            height="40" title="Sphinx" alt="Sphinx"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Software-Engineering"><img
             src="https://avatars.githubusercontent.com/u/109019481?s=280&v=4"
-            height="40" alt="Mkdocs"></a> &nbsp; &nbsp;
+            height="40" title="Mkdocs" alt="Mkdocs"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Software-Engineering"><img
             src="https://devopstutodoc.readthedocs.io/en/latest/_images/pdoc_logo.png"
-            height="40" alt="pdoc"></a> &nbsp; &nbsp;
+            height="40" title="pdoc" alt="pdoc"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/CSVTU-GPT"><img
             src="https://cdn.dribbble.com/userupload/31760826/file/original-e524803442d2c06b859f5b093f1334b8.png?resize=1600x1200"
-            height="40" alt="Fuzzywuzzy"></a> &nbsp; &nbsp;
+            height="40" title="Fuzzywuzzy" alt="Fuzzywuzzy"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Madhurima-Mindscape"><img
             src="https://repository-images.githubusercontent.com/59227528/0dfbe280-8550-11e9-9160-5688d1b3b508"
-            height="40" alt="Jekyll"></a>
+            height="40" title="Jekyll" alt="Jekyll"></a> &nbsp; &nbsp;
+   <a href="https://github.com/madhurimarawat/Madhurima-Mindscape"><img
+            src="https://cdn-icons-png.flaticon.com/512/9100/9100707.png"
+            height="40" title="Translate.JS" alt="Translate.JS"></a>
 </p>
 
 ### 💻 &nbsp;Databases :
@@ -164,13 +167,13 @@ Click on the icon to see the associated repository
 <p>  
 <a href="https://github.com/madhurimarawat/Semester-Notes/tree/main/3%20SEMESTER/Database%20Management%20System"><img
         src="https://raw.githubusercontent.com/madhurimarawat/Badger-Icons/main/assets/databases/mysql/concept-logo-1-transparent.webp"
-        height="40" alt="MySQL"></a> &nbsp; &nbsp;
+        height="40" title="MySQL" alt="MySQL"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Stock-Market-Prediction"><img
         src="https://raw.githubusercontent.com/devicons/devicon/master/icons/influxdb/influxdb-original.svg"
-        height="40" alt="InfluxDB"></a> &nbsp; &nbsp;
+        height="40" title="InfluxDB" alt="InfluxDB"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Big-Data-Analytics"><img
         src="https://logodix.com/logo/981909.png"
-        height="40" alt="Hive"></a>
+        height="40" title="Hive" alt="Hive"></a>
 </p>  
 
 ### 🌟 &nbsp; Technology and Tools :
@@ -178,73 +181,77 @@ Click on the icon to see the associated repository
 <p>  
 <a href="https://github.com/madhurimarawat/Learning-Programming-Concepts-With-C"><img
         src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gcc/gcc-original.svg"
-        height="40" alt="GCC"></a> &nbsp; &nbsp;
+        height="40" title="GCC" alt="GCC"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Python-for-Datascience"><img
         src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg"
-        height="40" alt="Jupyter"></a> &nbsp; &nbsp;
+        height="40" title="Jupyter" alt="Jupyter"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Python-for-Datascience"><img
         src="https://raw.githubusercontent.com/devicons/devicon/master/icons/anaconda/anaconda-original-wordmark.svg"
-        height="40" alt="Anaconda"></a> &nbsp; &nbsp;
+        height="40" title="Anaconda" alt="Anaconda"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Data-Visualization-using-python"><img
         src="https://colab.research.google.com/img/colab_favicon_256px.png"
-        height="40" alt="Google Colab"></a> &nbsp; &nbsp;
+        height="40" title="Google Colab" alt="Google Colab"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/R-for-Datascience"><img
         src="https://logos-download.com/wp-content/uploads/2020/06/RStudio_Logo.png"
-        height="40" alt="RStudio"></a> &nbsp; &nbsp;  
+        height="40" title="RStudio" alt="RStudio"></a> &nbsp; &nbsp;  
 <a href="https://github.com/madhurimarawat/Machine-Learning-Using-Python"><img
         src="https://logonoid.com/images/pycharm-logo.png"
-        height="40" alt="PyCharm"></a> &nbsp; &nbsp;
+        height="40" title="PyCharm" alt="PyCharm"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Programming-in-PHP"><img
         src="https://images.seeklogo.com/logo-png/38/2/visual-studio-code-logo-png_seeklogo-384323.png"
-        height="40" alt="Visual Studio Code"></a> &nbsp; &nbsp;
+        height="40" title="Visual Studio Code" alt="Visual Studio Code"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Library-Management-System"><img
         src="https://kids.kiddle.co/images/thumb/6/69/Notepad%2B%2B_Logo.svg/512px-Notepad%2B%2B_Logo.svg.png"
-        height="40" alt="Notepad++"></a> &nbsp; &nbsp;
+        height="40" title="Notepad++" alt="Notepad++"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Ruby-Programming"><img
         src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Komodo_IDE_logo.png/500px-Komodo_IDE_logo.png"
-        height="40" alt="Komodo IDE"></a> &nbsp; &nbsp;
+        height="40" title="Komodo IDE" alt="Komodo IDE"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Stock-Market-Prediction"><img
         src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg"
-        height="40" alt="Grafana"></a> &nbsp; &nbsp;
+        height="40" title="Grafana" alt="Grafana"></a> &nbsp; &nbsp;
 <a href="https://madhurimarawat.github.io/Semester-Notes/Astyle-Commands.html"><img
         src="https://logonoid.com/images/a-style-logo.png"
-        height="40" alt="AStyle"></a> &nbsp; &nbsp;
+        height="40" title="AStyle" alt="AStyle"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Learning-Git"><img
         src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"
-        height="40" alt="Git"></a> &nbsp; &nbsp;
+        height="40" title="Git" alt="Git"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Learning-GitHub-Actions-CI"><img
         src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg"
-        height="40" alt="GitHub Actions"></a> &nbsp; &nbsp;
+        height="40" title="GitHub Actions" alt="GitHub Actions"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Learning-Travis-CI"><img
         src="https://raw.githubusercontent.com/devicons/devicon/master/icons/travis/travis-original.svg"
-        height="40" alt="Travis CI"></a> &nbsp; &nbsp; 
+        height="40" title="Travis CI" alt="Travis CI"></a> &nbsp; &nbsp; 
 <a href="https://madhurimarawat.github.io/Semester-Notes/Hadoop-Commands.html"><img
         src="https://raw.githubusercontent.com/devicons/devicon/master/icons/hadoop/hadoop-original.svg"
-        height="40" alt="Hadoop"></a> &nbsp; &nbsp;
+        height="40" title="Hadoop" alt="Hadoop"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Big-Data-Analytics"><img
         src="https://logodix.com/logo/2007042.png"
-        height="40" alt="Apache Kafka"></a> &nbsp; &nbsp;
+        height="40" title="Apache Kafka" alt="Apache Kafka"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Big-Data-Analytics"><img
         src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachespark/apachespark-original.svg"
-        height="40" alt="Apache Spark"></a> &nbsp; &nbsp;
+        height="40" title="Apache Spark" alt="Apache Spark"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Learning-Codacy"><img
         src="https://ph-files.imgix.net/ca7fcfaa-d079-497f-a582-1e20ccde0ca9.png?auto=compress,format&codec=mozjpeg&cs=strip&dpr=2&fit=crop&frame=1&h=64&w=64"
-        height="40" alt="Codacy"></a> &nbsp; &nbsp;
+        height="40" title="Codacy" alt="Codacy"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Learning-CodeFactor"><img
         src="https://images.seeklogo.com/logo-png/33/3/codefactor-logo-png_seeklogo-339933.png"
-        height="40" alt="CodeFactor"></a> &nbsp; &nbsp;
+        height="40" title="CodeFactor" alt="CodeFactor"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Data-Warehousing"><img
         src="https://cdn.iconscout.com/icon/premium/png-256-thumb/data-warehouse-2545030-2127854.png"
-        height="40" alt="Data Warehouse"></a> &nbsp; &nbsp;
+        height="40" title="Data Warehouse" alt="Data Warehouse"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Data-Warehousing"><img
         src="https://www.pngmart.com/files/23/Snowflake-Logo-PNG-Transparent.png"
-        height="40" alt="Snowflake"></a> &nbsp; &nbsp;
+        height="40" title="Snowflake" alt="Snowflake"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Cloud-Computing"><img
         src="https://localstack.gallerycdn.vsassets.io/extensions/localstack/localstack/0.1.1/1689254756002/Microsoft.VisualStudio.Services.Icons.Default"
-        height="40" alt="LocalStack"></a> &nbsp; &nbsp;
+        height="40" title="LocalStack" alt="LocalStack"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Cloud-Computing"><img
         src="https://docker.awsworkshop.io/images/Moby-logo.png"
-        height="40" alt="Docker"></a>
+        height="40" title="Docker" alt="Docker"></a>
+  &nbsp; &nbsp;
+<a href="https://github.com/madhurimarawat/Madhurima-Mindscape"><img
+            src="https://docs.shepherdjs.dev/_astro/Shepherd-Lamb.B9J44-2J.svg"
+            height="40" title="Shepherd.js" alt="Shepherd.js"></a>
 </p>  
 
 ### 🌐 &nbsp; Web Servers :
@@ -252,13 +259,13 @@ Click on the icon to see the associated repository
 <p>  
 <a href="https://github.com/madhurimarawat/Programming-in-PHP"><img
         src="https://www.apachefriends.org/images/xampp-logo-ac950edf.svg"
-        height="40" alt="XAMPP"></a> &nbsp; &nbsp;
+        height="40" title="XAMPP" alt="XAMPP"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/Machine-Learning-Projects-In-Python"><img
         src="https://www.pngfind.com/pngs/m/128-1286693_flask-framework-logo-svg-hd-png-download.png"
-        height="40" alt="Flask"></a> &nbsp; &nbsp;
+        height="40" title="Flask" alt="Flask"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/ML-Model-Datasets-Using-Streamlits/tree/main"><img
         src="https://miro.medium.com/v2/resize:fit:628/1*MpZGG5oPHVFlFDTu4b_1IA.png"
-        height="40" alt="Streamlit"></a> 
+        height="40" title="Streamlit" alt="Streamlit"></a> 
 </p>
 
 ### 📊 &nbsp;Web Services :
@@ -266,10 +273,10 @@ Click on the icon to see the associated repository
 <p>  
 <a href="https://github.com/madhurimarawat/Library-Management-System"><img
         src="https://cdn.freebiesupply.com/logos/large/2x/netlify-logo-png-transparent.png"
-        height="40" alt="Netlify"></a> &nbsp; &nbsp;
+        height="40" title="Netlify" alt="Netlify"></a> &nbsp; &nbsp;
 <a href="https://github.com/madhurimarawat/CodeCulture-Daily"><img
         src="https://techcommunity.microsoft.com/t5/s/gxcuf89792/images/bS00MjQ2MzA0LTYyMDQxOWlGRDYyQ0U1QTM1RTVBRUQ0?image-dimensions=450x600&constrain-image=true"
-        height="40" alt="Github Pages"></a>
+        height="40" title="Github Pages" alt="Github Pages"></a>
 </p>  
 
 </details>
