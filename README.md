@@ -450,8 +450,8 @@ During this program, I developed expertise in creating ML models and contributed
 **📝 Description:** A well-organized collection of UPSC preparation material, including handwritten notes, curated resources, and essential study content. Designed to simplify learning by bringing everything into one structured place. Ideal for quick revision, concept clarity, and efficient exam preparation.
 
 #### 🔄 Latest Committed Repository
-**🛠️ Updated Repo:**  [Madhurima-Mindscape](https://github.com/madhurimarawat/Madhurima-Mindscape)
-**📝 Description:** A Jekyll-powered personal blogging platform featuring personal reflections, tech insights, project diaries, poetry, and creative photography. Explore interactive themes, saved articles, read-aloud functionality, blog insights, and more!
+**🛠️ Updated Repo:**  [madhurimarawat](https://github.com/madhurimarawat/madhurimarawat)
+**📝 Description:** Configuration files to enhance my GitHub profile. Feel free to use them, suggest improvements, or 🌟 the repo if you like! ✍
 
 #### ⭐ Most Starred Repository
 **📌 Top Repo:**  [Semester-Notes](https://github.com/madhurimarawat/Semester-Notes)
