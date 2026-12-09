@@ -500,7 +500,7 @@ During this program, I developed expertise in creating ML models and contributed
  
 <!-- JOKE-SECTION-START -->
 **😂 Joke of the Day:**
-> Using Apache ZooKeeper: 'Ah yes, let’s manage our **highly distributed system** with something named after a place that keeps wild animals.' 🦁🤯
+> Apache Spark: Because nothing screams 'lightweight' like a **massive distributed computing framework** named after fire. 🔥💻
 <!-- JOKE-SECTION-END -->
 
 </details>
