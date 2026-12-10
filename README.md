@@ -500,7 +500,7 @@ During this program, I developed expertise in creating ML models and contributed
  
 <!-- JOKE-SECTION-START -->
 **😂 Joke of the Day:**
-> Apache Spark: Because nothing screams 'lightweight' like a **massive distributed computing framework** named after fire. 🔥💻
+> Brainfuck devs are hardcore. They debug without error messages. 💻🔍
 <!-- JOKE-SECTION-END -->
 
 </details>
