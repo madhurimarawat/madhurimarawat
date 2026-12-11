@@ -500,7 +500,7 @@ During this program, I developed expertise in creating ML models and contributed
  
 <!-- JOKE-SECTION-START -->
 **😂 Joke of the Day:**
-> Brainfuck devs are hardcore. They debug without error messages. 💻🔍
+> How do you know a programmer is at the gym? They're always working on their *core*. 💪
 <!-- JOKE-SECTION-END -->
 
 </details>
