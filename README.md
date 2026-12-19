@@ -500,7 +500,7 @@ During this program, I developed expertise in creating ML models and contributed
  
 <!-- JOKE-SECTION-START -->
 **😂 Joke of the Day:**
-> Why was the function feeling lost? It didn’t return anything. 🔄
+> Programmers aren’t the only ones with imposter syndrome. Spark’s logo is a star… yet it’s mostly used for batch jobs. 🌟⌛
 <!-- JOKE-SECTION-END -->
 
 </details>
