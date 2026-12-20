@@ -500,7 +500,7 @@ During this program, I developed expertise in creating ML models and contributed
  
 <!-- JOKE-SECTION-START -->
 **😂 Joke of the Day:**
-> Programmers aren’t the only ones with imposter syndrome. Spark’s logo is a star… yet it’s mostly used for batch jobs. 🌟⌛
+> The dev said he’d fix the bug tomorrow… He’s still debugging from 2019. ⏳
 <!-- JOKE-SECTION-END -->
 
 </details>
