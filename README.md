@@ -500,7 +500,7 @@ During this program, I developed expertise in creating ML models and contributed
  
 <!-- JOKE-SECTION-START -->
 **😂 Joke of the Day:**
-> AI researchers: 'We’re building human-like intelligence.' Also AI: *'Here is an image of a ‘horse-banana.’'* 🍌🐎
+> I thought debugging would be hard. Then I realized… writing the code was even harder. 🤦‍♂️🔥
 <!-- JOKE-SECTION-END -->
 
 </details>
