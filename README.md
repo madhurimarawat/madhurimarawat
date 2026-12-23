@@ -500,7 +500,7 @@ During this program, I developed expertise in creating ML models and contributed
  
 <!-- JOKE-SECTION-START -->
 **😂 Joke of the Day:**
-> I thought debugging would be hard. Then I realized… writing the code was even harder. 🤦‍♂️🔥
+> Fr, GitHub Actions be wild sometimes. One minute you're automating like a boss, next minute it's like, *'Nah fam, rate limit exceeded.'* 💀💨
 <!-- JOKE-SECTION-END -->
 
 </details>
