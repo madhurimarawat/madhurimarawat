@@ -500,7 +500,7 @@ During this program, I developed expertise in creating ML models and contributed
  
 <!-- JOKE-SECTION-START -->
 **😂 Joke of the Day:**
-> Me: 'I should sleep.' Brain: 'What if you rewrote your entire project in Rust?' 🛌🦀
+> Haskell devs don’t make mistakes. They just return 'Nothing.' 🚫💡
 <!-- JOKE-SECTION-END -->
 
 </details>
