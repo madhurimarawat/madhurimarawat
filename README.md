@@ -500,7 +500,7 @@ During this program, I developed expertise in creating ML models and contributed
  
 <!-- JOKE-SECTION-START -->
 **😂 Joke of the Day:**
-> LinkedIn: 'Tell us about yourself!' Me: 'Bro, I have no idea who I even am.' 🤷‍♂️💀
+> I opened my IDE and just... stared at it. For 30 minutes. Doing nothing. Just contemplating life. 👀⌛
 <!-- JOKE-SECTION-END -->
 
 </details>
