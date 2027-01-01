@@ -500,7 +500,7 @@ During this program, I developed expertise in creating ML models and contributed
  
 <!-- JOKE-SECTION-START -->
 **😂 Joke of the Day:**
-> Kafka: Named after Franz Kafka because using it feels like being trapped in an absurd, bureaucratic nightmare. 🏛️📜
+> LinkedIn: 'Tell us about yourself!' Me: 'Bro, I have no idea who I even am.' 🤷‍♂️💀
 <!-- JOKE-SECTION-END -->
 
 </details>
