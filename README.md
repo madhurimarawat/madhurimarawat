@@ -143,7 +143,7 @@ Click on the icon to see the associated repository
             src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg"
             height="40" title="Pytest" alt="Pytest"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Software-Engineering"><img
-            src="https://blackfennec.org/images/sphinx.png"
+            src="https://www.jetbrains.com/guide/assets/sphinxdoc-ca1beff5.png"
             height="40" title="Sphinx" alt="Sphinx"></a> &nbsp; &nbsp;
     <a href="https://github.com/madhurimarawat/Software-Engineering"><img
             src="https://avatars.githubusercontent.com/u/109019481?s=280&v=4"
