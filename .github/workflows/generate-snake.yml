@@ -33,7 +33,7 @@ jobs:
     steps:
       # Step 1️⃣: Clone the repository
       - name: Clone Repository
-        uses: actions/checkout@v3  # ✅ Fetches the latest code from `main` branch
+        uses: actions/checkout@v7  # ✅ Fetches the latest code from `main` branch
 
       # Step 2️⃣: Generate the Snake Contribution Graph
       - name: Generate Snake Animation

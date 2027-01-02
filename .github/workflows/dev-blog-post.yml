@@ -37,7 +37,7 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4 # ✅ Clones the repository
+        uses: actions/checkout@v7 # ✅ Clones the repository
 
       # ✅ Fetches Latest Dev.to Blog Posts & Inserts in BLOG-POST-LIST
       - name: Fetch Latest Dev.to Blog Posts

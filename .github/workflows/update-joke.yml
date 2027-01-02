@@ -30,7 +30,7 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4  # ✅ Clones the repository
+        uses: actions/checkout@v7  # ✅ Clones the repository
 
       - name: Select a Random Joke
         id: joke_picker
